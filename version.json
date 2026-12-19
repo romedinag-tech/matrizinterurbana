@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "fecha": "2026-12-19",
+ "sitio": "https://romedinag-tech.github.io/matrizinterurbana/",
+ "cambio": "v1: primera versión",
+ "controles": {
+  "zonas": 124,
+  "pares": 7455,
+  "viajes": 117631,
+  "peajes": {
+   "Angostura": [
+    41384,
+    43114
+   ],
+   "Quinta": [
+    18403,
+    18275
+   ],
+   "Río Claro": [
+    17760,
+    17108
+   ],
+   "Retiro": [
+    11745,
+    14273
+   ],
+   "Santa Clara": [
+    7226,
+    6875
+   ],
+   "Las Maicas": [
+    6177,
+    4873
+   ],
+   "Huinanco": [
+    7808,
+    10577
+   ]
+  }
+ },
+ "sha256_index_html": {
+  "local": "b49d2fbb51c4cfaf7a30a038798747ab053c3564e3b4b6a2ced0d6ba2d40d885",
+  "lf_normalizado": "3fe8c398d2c91d4c19e99f1b0296524b6e8cd5175004319abc3357087d3ca3f4"
+ }
+}
