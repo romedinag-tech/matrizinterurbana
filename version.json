@@ -1,8 +1,8 @@
 {
- "version": 1,
+ "version": 2,
  "fecha": "2026-12-19",
  "sitio": "https://romedinag-tech.github.io/matrizinterurbana/",
- "cambio": "v1: primera versión",
+ "cambio": "v2: advierte que los viajes cortos están subestimados",
  "controles": {
   "zonas": 124,
   "pares": 7455,
@@ -39,7 +39,7 @@
   }
  },
  "sha256_index_html": {
-  "local": "b49d2fbb51c4cfaf7a30a038798747ab053c3564e3b4b6a2ced0d6ba2d40d885",
-  "lf_normalizado": "3fe8c398d2c91d4c19e99f1b0296524b6e8cd5175004319abc3357087d3ca3f4"
+  "local": "00a484f40b3736ad82ebbf0dcf6680fa37b38224cf0da740b931603e9f24d628",
+  "lf_normalizado": "0997815387a427a5a1c7bcfdaad7e6fea6d09580226c2a467096bc846aef3aa6"
  }
 }
